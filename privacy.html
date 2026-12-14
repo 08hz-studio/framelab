@@ -42,9 +42,9 @@
   <ul>
     <li>Your timecoded markers, thumbnails, and color palettes per video.</li>
     <li>Your preferences (FPS, language, DaVinci Resolve timecode offset).</li>
-    <li>Your local preview timer or optional Pro license activation ID.</li>
+    <li>Your local preview timer, optional Pro license key, activation ID, and validation timestamps.</li>
   </ul>
-  <p>You can delete all stored data at any time inside FrameLab or by uninstalling the extension.</p>
+  <p>You can remove individual projects in FrameLab or remove all local extension data by uninstalling it. Deactivate your Pro license before uninstalling to release the device slot.</p>
 
   <h2>3. Optional Pro License Validation &amp; Payments</h2>
   <p>
@@ -54,13 +54,14 @@
   <p>
     Only if you voluntarily enter a FrameLab Pro license key, the extension communicates with
     <code>https://api.polar.sh</code> to activate, validate, or deactivate your license key (up to 2 devices).
-    No browsing history or video data is ever transmitted. See Polar's privacy policy at
+    License requests include the license key, organization/benefit identifiers as applicable, the activation ID, and a device label based on the operating platform. FrameLab rechecks paid licenses periodically; it does not transmit browsing history or video data. See Polar's privacy policy at
     <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener">polar.sh/legal/privacy</a>.
   </p>
 
   <h2>4. Permissions Explained</h2>
   <ul>
     <li><code>storage</code> &amp; <code>unlimitedStorage</code>: Save your markers, HD thumbnails, and palettes locally.</li>
+    <li><code>alarms</code>: Schedule periodic Pro license checks.</li>
     <li><code>https://api.polar.sh/*</code>: Activate and validate optional FrameLab Pro license keys.</li>
     <li>YouTube &amp; Vimeo host access: Display the FrameLab analysis deck beneath video players on watch pages.</li>
   </ul>
